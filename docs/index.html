@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Acil Güncellemeler</title>
+<style>
+:root{
+  --bg:#f5f6f8;--card:#fff;--fg:#151a22;--muted:#5a6575;--line:#dfe3ea;--accent:#0b5fff;
+  --red:#b3261e;--redbg:#fde9e7;--amber:#8a5a00;--amberbg:#fff1cf;--blue:#0b4fd0;--bluebg:#e5eeff;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f1318;--card:#171c23;--fg:#e8ecf2;--muted:#9aa5b4;--line:#28313c;--accent:#7aa7ff;
+  --red:#ff9189;--redbg:#3b1e1c;--amber:#ffd27a;--amberbg:#3a2f12;--blue:#a5c0ff;--bluebg:#1c2a47;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:22px;margin:0 0 2px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.chip[aria-pressed="true"]{color:#0b1220}}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+input,select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+input{flex:1;min-width:160px}
+.count{color:var(--muted);font-size:13px;margin:4px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.card.hot{border-left-color:var(--red)}
+.card.crit{border-left-color:var(--amber)}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cve{font-weight:600}
+.badge{font-size:12px;border-radius:6px;padding:2px 8px}
+.b-exploited,.b-kev{background:var(--redbg);color:var(--red)}
+.b-critical{background:var(--amberbg);color:var(--amber)}
+.cvss{margin-left:auto;font-size:13px;color:var(--muted)}
+.title{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.fam{font-size:12px;background:var(--bluebg);color:var(--blue);border-radius:6px;padding:2px 8px}
+.kbs{margin-top:8px;border-top:1px solid var(--line);padding-top:8px;font-size:14px}
+.kb{display:flex;flex-wrap:wrap;gap:6px 12px;padding:2px 0}
+.kb .f{color:var(--muted);font-size:13px}
+.date{color:var(--muted);font-size:12px}
+.empty{padding:40px 12px;text-align:center;color:var(--muted)}
+.oobbox{background:var(--amberbg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:6px 0 14px}
+.oobbox h2{font-size:14px;margin:0 0 6px;color:var(--amber)}
+.oobrow{padding:5px 0;font-size:14px}
+.oobrow .kb{padding-top:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Windows Acil Güncellemeler</h1>
+  <div class="sub" id="sub">Yükleniyor…</div>
+
+  <div class="bar" id="fams" role="group" aria-label="Ürün filtresi"></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="CVE, KB veya başlıkta ara" aria-label="Ara">
+    <select id="reason" aria-label="Neden filtresi">
+      <option value="all">Tüm acil kayıtlar</option>
+      <option value="exploited">Aktif istismar / CISA KEV</option>
+      <option value="critical">CVSS ≥ 9.0</option>
+    </select>
+  </div>
+  <div id="oob"></div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+const REASON = {exploited:"Aktif istismar", kev:"CISA KEV", critical:"CVSS ≥ 9.0"};
+const state = {data:null, fams:new Set(), reason:"all", q:""};
+
+function h(tag, attrs, ...kids){
+  const e = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs || {})){
+    if (k === "class") e.className = v;
+    else if (k === "href"){ if (typeof v === "string" && v.startsWith("https://")){ e.href = v; e.target = "_blank"; e.rel = "noopener noreferrer"; } }
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v);
+  }
+  for (const k of kids.flat()){ if (k == null) continue; e.append(k.nodeType ? k : document.createTextNode(String(k))); }
+  return e;
+}
+const $ = s => document.querySelector(s);
+const fmtDate = s => { const d = new Date(s); return isNaN(d) ? "" : d.toLocaleDateString("tr-TR", {day:"numeric", month:"long", year:"numeric"}); };
+
+function loadPrefs(){ try { const p = JSON.parse(localStorage.getItem("prefs") || "{}"); if (Array.isArray(p.fams)) state.fams = new Set(p.fams); } catch(e){} }
+function savePrefs(){ try { localStorage.setItem("prefs", JSON.stringify({fams:[...state.fams]})); } catch(e){} }
+
+function visible(i){
+  if (state.fams.size && !i.families.some(f => state.fams.has(f))) return false;
+  if (state.reason === "exploited" && !(i.reasons.includes("exploited") || i.reasons.includes("kev"))) return false;
+  if (state.reason === "critical" && !i.reasons.includes("critical")) return false;
+  if (state.q){
+    const hay = (i.cve + " " + i.title + " " + i.kbs.map(k => "KB" + k.kb).join(" ")).toLowerCase();
+    if (!hay.includes(state.q)) return false;
+  }
+  return true;
+}
+
+function card(i){
+  const hot = i.reasons.includes("exploited") || i.reasons.includes("kev");
+  const kbs = i.kbs.filter(k => !state.fams.size || k.families.some(f => state.fams.has(f)));
+  return h("div", {class:"card " + (hot ? "hot" : "crit")},
+    h("div", {class:"top"},
+      h("a", {class:"cve", href:"https://msrc.microsoft.com/update-guide/vulnerability/" + encodeURIComponent(i.cve)}, i.cve),
+      i.reasons.map(r => h("span", {class:"badge b-" + r}, REASON[r])),
+      h("span", {class:"cvss"}, "CVSS " + Number(i.cvss).toFixed(1))),
+    h("div", {class:"title"}, i.title),
+    h("div", {class:"meta"}, i.families.map(f => h("span", {class:"fam"}, f))),
+    kbs.length ? h("div", {class:"kbs"}, kbs.map(k =>
+      h("div", {class:"kb"},
+        h("a", {href:k.url}, "KB" + k.kb),
+        h("a", {href:k.catalog}, "Update Catalog"),
+        h("span", {class:"f"}, k.families.join(", "))))) : null,
+    h("div", {class:"date"}, "Yayın: " + fmtDate(i.released) + (i.kev_added ? " · KEV'e eklenme: " + fmtDate(i.kev_added) : "")));
+}
+
+function renderOob(){
+  const box = $("#oob"); box.replaceChildren();
+  const rows = (state.data.oob || []).filter(o => !state.fams.size || !o.families.length || o.families.some(f => state.fams.has(f)));
+  if (!rows.length) return;
+  box.append(h("div", {class:"oobbox"},
+    h("h2", {}, "Plan dışı (out-of-band) güncellemeler · son 60 gün"),
+    rows.map(o => h("div", {class:"oobrow"},
+      o.link ? h("a", {href:o.link}, o.title) : o.title,
+      h("div", {class:"date"}, [fmtDate(o.published), o.families.join(", ")].filter(Boolean).join(" · ")),
+      o.kbs.length ? h("div", {class:"kb"}, o.kbs.map(kb =>
+        h("a", {href:"https://www.catalog.update.microsoft.com/Search.aspx?q=KB" + encodeURIComponent(kb)}, "KB" + kb + " · Update Catalog"))) : null))));
+}
+
+function render(){
+  const d = state.data;
+  renderOob();
+  const box = $("#fams"); box.replaceChildren();
+  d.families.forEach(f => box.append(h("button", {class:"chip", type:"button", "aria-pressed":String(state.fams.has(f)),
+    onclick:() => { state.fams.has(f) ? state.fams.delete(f) : state.fams.add(f); savePrefs(); render(); }}, f)));
+  if (state.fams.size) box.append(h("button", {class:"chip", type:"button", "aria-pressed":"false",
+    onclick:() => { state.fams.clear(); savePrefs(); render(); }}, "Temizle"));
+
+  const shown = d.items.filter(visible);
+  $("#count").textContent = shown.length + " / " + d.items.length + " kayıt";
+  const list = $("#list"); list.replaceChildren();
+  if (!shown.length) list.append(h("div", {class:"empty"}, d.items.length ? "Filtreye uyan kayıt yok." : "Henüz veri yok. İlk güncelleme çalıştıktan sonra burada görünecek."));
+  shown.forEach(i => list.append(card(i)));
+}
+
+async function init(){
+  loadPrefs();
+  $("#q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); });
+  $("#reason").addEventListener("change", e => { state.reason = e.target.value; render(); });
+  // data.js dosyadan açılınca (file://) da çalışır; tarayıcılar file:// üzerinde fetch'i engeller.
+  state.data = window.WIN_DATA || null;
+  if (!state.data){
+    try {
+      const r = await fetch("data.json", {cache:"no-store"});
+      if (!r.ok) throw new Error(r.status);
+      state.data = await r.json();
+    } catch (e){
+      $("#sub").textContent = "Veri yüklenemedi. Aynı klasörde data.js veya data.json olduğundan emin ol.";
+      return;
+    }
+  }
+  const d = state.data;
+  const up = d.generated_at ? "Son veri değişikliği: " + new Date(d.generated_at).toLocaleString("tr-TR") : "Henüz veri üretilmedi";
+  $("#sub").textContent = "Kaynak: Microsoft MSRC ve CISA KEV · " + up;
+  render();
+}
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "feeds": [
+    {
+      "name": "Microsoft Support - Windows 10",
+      "url": "https://support.microsoft.com/en-us/feed/rss/6ae59d69-36fc-8e4d-23dd-631d98bf74a9",
+      "families": ["Windows 10"]
+    }
+  ]
+}
