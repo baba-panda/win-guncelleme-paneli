@@ -1,0 +1,54 @@
+name: update
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # her saat başı 17. dakika (UTC)
+  workflow_dispatch:
+    inputs:
+      test_mail:
+        description: "SMTP ayarlarını denemek için test maili gönder"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      MAIL_TO: ${{ secrets.MAIL_TO }}
+      MAIL_FROM: ${{ secrets.MAIL_FROM }}
+      PANEL_URL: ${{ vars.PANEL_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test maili
+        if: ${{ inputs.test_mail }}
+        run: python scripts/notify.py --test-mail
+
+      - name: Veriyi güncelle
+        run: python scripts/build.py
+
+      - name: E-posta bildirimi
+        run: python scripts/notify.py
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json docs/data.js state/notified.json
+          git diff --cached --quiet || git commit -m "data: güncelle [skip ci]"
+          git push
