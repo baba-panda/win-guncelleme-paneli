@@ -1,7 +1,7 @@
 {
   "docs": [
-    "2026-Nov",
     "2026-Dec",
+    "2026-Nov",
     "2026-Oct"
   ],
   "families": [
@@ -15,6 +15,91 @@
     "Server 2025"
   ],
   "items": [
+    {
+      "cve": "CVE-2026-145705",
+      "title": "Windows HTTP.sys Information Disclosure Vulnerability",
+      "cvss": 7.5,
+      "reasons": [
+        "kev"
+      ],
+      "families": [
+        "Windows 10",
+        "Windows 11",
+        "Server 2019",
+        "Server 2022",
+        "Server 2025"
+      ],
+      "kbs": [
+        {
+          "kb": "5133464",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5133464",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5133464",
+          "families": [
+            "Server 2022"
+          ]
+        },
+        {
+          "kb": "5134633",
+          "url": "https://support.microsoft.com/help/5134633",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134633",
+          "families": [
+            "Server 2025"
+          ]
+        },
+        {
+          "kb": "5134635",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134635",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134635",
+          "families": [
+            "Server 2025"
+          ]
+        },
+        {
+          "kb": "5134640",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134640",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134640",
+          "families": [
+            "Windows 10",
+            "Server 2019"
+          ]
+        },
+        {
+          "kb": "5134642",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134642",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134642",
+          "families": [
+            "Windows 10"
+          ]
+        },
+        {
+          "kb": "5135564",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135564",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5135564",
+          "families": [
+            "Windows 11"
+          ]
+        },
+        {
+          "kb": "5135566",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135566",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5135566",
+          "families": [
+            "Windows 11"
+          ]
+        },
+        {
+          "kb": "5135659",
+          "url": "https://support.microsoft.com/help/5135659",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5135659",
+          "families": [
+            "Windows 11"
+          ]
+        }
+      ],
+      "released": "2026-12-16T08:00:00",
+      "doc": "2026-Dec",
+      "kev_added": "2026-12-16"
+    },
     {
       "cve": "CVE-2026-105519",
       "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
@@ -110,91 +195,6 @@
       "released": "2026-12-14T08:00:00",
       "doc": "2026-Dec",
       "kev_added": "2026-12-10"
-    },
-    {
-      "cve": "CVE-2026-145705",
-      "title": "HTTP.sys Information Disclosure Vulnerability",
-      "cvss": 7.5,
-      "reasons": [
-        "kev"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5133464",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5133464",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5133464",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5134633",
-          "url": "https://support.microsoft.com/help/5134633",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134633",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5134635",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134635",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134635",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5134640",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134640",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134640",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5134642",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134642",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134642",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5135564",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135564",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5135564",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5135566",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135566",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5135566",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5135659",
-          "url": "https://support.microsoft.com/help/5135659",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5135659",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-12-08T08:00:00",
-      "doc": "2026-Dec",
-      "kev_added": "2026-12-16"
     },
     {
       "cve": "CVE-2026-111497",
@@ -6670,5 +6670,5 @@
     }
   ],
   "oob": [],
-  "generated_at": "2026-12-16T21:50:26+00:00"
+  "generated_at": "2026-12-17T01:10:51+00:00"
 }
