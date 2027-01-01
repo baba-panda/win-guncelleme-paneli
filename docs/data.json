@@ -2,7 +2,7 @@
   "docs": [
     "2026-Oct",
     "2026-Dec",
-    "2026-Sep"
+    "2026-Aug"
   ],
   "families": [
     "Windows 10",
@@ -387,126 +387,134 @@
       "kev_added": "2026-10-13"
     },
     {
-      "cve": "CVE-2026-81963",
-      "title": "Windows Update Stack Elevation of Privilege Vulnerability",
-      "cvss": 7.8,
-      "reasons": [
-        "exploited",
-        "kev"
-      ],
-      "families": [
-        "Windows 11",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-10-07T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": "2026-09-08"
-    },
-    {
-      "cve": "CVE-2026-85880",
-      "title": "Windows Advanced Local Procedure Call (ALPC) Elevation of Privilege Vulnerability",
-      "cvss": 7.8,
+      "cve": "CVE-2026-68820",
+      "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability",
+      "cvss": 7.0,
       "reasons": [
         "exploited",
         "kev"
       ],
       "families": [
         "Windows 10",
+        "Windows 11",
         "Server 2012",
         "Server 2012 R2",
         "Server 2016",
         "Server 2019",
-        "Server 2022"
+        "Server 2022",
+        "Server 2025"
       ],
       "kbs": [
         {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
+          "kb": "5120228",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120228",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120228",
+          "families": [
+            "Server 2025"
+          ]
+        },
+        {
+          "kb": "5120229",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120229",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120229",
+          "families": [
+            "Server 2022"
+          ]
+        },
+        {
+          "kb": "5120233",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120233",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120233",
+          "families": [
+            "Server 2025"
+          ]
+        },
+        {
+          "kb": "5120238",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120238",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120238",
           "families": [
             "Windows 10",
             "Server 2019"
           ]
         },
         {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
+          "kb": "5120240",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120240",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120240",
           "families": [
-            "Windows 10"
+            "Windows 11"
           ]
         },
         {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
+          "kb": "5120242",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120242",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120242",
           "families": [
             "Server 2022"
           ]
         },
         {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
+          "kb": "5120249",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120249",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120249",
           "families": [
-            "Server 2012"
+            "Windows 10"
           ]
         },
         {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
+          "kb": "5120385",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120385",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120385",
           "families": [
             "Server 2012 R2"
           ]
         },
         {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
+          "kb": "5120386",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120386",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120386",
+          "families": [
+            "Server 2012"
+          ]
+        },
+        {
+          "kb": "5120418",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120418",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120418",
           "families": [
             "Windows 10",
             "Server 2016"
           ]
+        },
+        {
+          "kb": "5120994",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120994",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120994",
+          "families": [
+            "Windows 11"
+          ]
+        },
+        {
+          "kb": "5121000",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5121000",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5121000",
+          "families": [
+            "Windows 11"
+          ]
+        },
+        {
+          "kb": "5121003",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5121003",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5121003",
+          "families": [
+            "Windows 11"
+          ]
         }
       ],
-      "released": "2026-09-16T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": "2026-09-08"
+      "released": "2026-08-11T07:00:00",
+      "doc": "2026-Aug",
+      "kev_added": "2026-08-11"
     },
     {
       "cve": "CVE-2026-85814",
@@ -716,111 +724,6 @@
       ],
       "released": "2026-12-28T08:00:00",
       "doc": "2026-Oct",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-72982",
-      "title": "Windows Netlogon Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-12-28T08:00:00",
-      "doc": "2026-Sep",
       "kev_added": null
     },
     {
@@ -1526,216 +1429,6 @@
       ],
       "released": "2026-11-13T08:00:00",
       "doc": "2026-Oct",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69491",
-      "title": "Microsoft DirectMusic Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-11-11T08:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-68839",
-      "title": "Windows USB Mass Storage Class Driver Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-11-10T08:00:00",
-      "doc": "2026-Sep",
       "kev_added": null
     },
     {
@@ -5876,8 +5569,8 @@
       "kev_added": null
     },
     {
-      "cve": "CVE-2026-72979",
-      "title": "Windows DHCP Server Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-65791",
+      "title": "Windows iSCSI Target Service Remote Code Execution Vulnerability",
       "cvss": 9.8,
       "reasons": [
         "critical"
@@ -5893,360 +5586,79 @@
       ],
       "kbs": [
         {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
+          "kb": "5120228",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120228",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120228",
           "families": [
             "Server 2025"
           ]
         },
         {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
+          "kb": "5120229",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120229",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120229",
+          "families": [
+            "Server 2022"
+          ]
+        },
+        {
+          "kb": "5120233",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120233",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120233",
+          "families": [
+            "Server 2025"
+          ]
+        },
+        {
+          "kb": "5120238",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120238",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120238",
           "families": [
             "Windows 10",
             "Server 2019"
           ]
         },
         {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
+          "kb": "5120242",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120242",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120242",
           "families": [
             "Server 2022"
           ]
         },
         {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
+          "kb": "5120385",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120385",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120385",
           "families": [
             "Server 2012 R2"
           ]
         },
         {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        }
-      ],
-      "released": "2026-10-09T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-73009",
-      "title": "Windows Secure Socket Tunneling Protocol (SSTP) Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
+          "kb": "5120386",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120386",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120386",
           "families": [
             "Server 2012"
           ]
         },
         {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
+          "kb": "5120418",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120418",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120418",
           "families": [
             "Windows 10",
             "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
           ]
         }
       ],
       "released": "2026-10-06T07:00:00",
-      "doc": "2026-Sep",
+      "doc": "2026-Aug",
       "kev_added": null
     },
     {
-      "cve": "CVE-2026-69586",
-      "title": "Microsoft Windows PDF Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-30T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69590",
-      "title": "Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-24T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-78445",
-      "title": "Windows Services for NFS ONCRPC XDR Driver Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-62893",
+      "title": "Windows Deployment Services TFTP Server Remote Code Execution Vulnerability",
       "cvss": 9.8,
       "reasons": [
         "critical"
@@ -6261,1182 +5673,82 @@
       ],
       "kbs": [
         {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
+          "kb": "5120228",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120228",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120228",
           "families": [
             "Server 2025"
           ]
         },
         {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
+          "kb": "5120229",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120229",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120229",
           "families": [
             "Server 2022"
           ]
         },
         {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
+          "kb": "5120233",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120233",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120233",
           "families": [
-            "Server 2012"
+            "Server 2025"
           ]
         },
         {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
+          "kb": "5120238",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120238",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120238",
+          "families": [
+            "Server 2019"
+          ]
+        },
+        {
+          "kb": "5120242",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120242",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120242",
+          "families": [
+            "Server 2022"
+          ]
+        },
+        {
+          "kb": "5120385",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120385",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120385",
           "families": [
             "Server 2012 R2"
           ]
         },
         {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Server 2016"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-77493",
-      "title": "Windows Graphics Component Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
+          "kb": "5120386",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120386",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120386",
           "families": [
             "Server 2012"
           ]
         },
         {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
+          "kb": "5120418",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120418",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120418",
           "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-73025",
-      "title": "Windows iSCSI Security Feature Bypass Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
             "Server 2016"
           ]
         }
       ],
       "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
+      "doc": "2026-Aug",
       "kev_added": null
     },
     {
-      "cve": "CVE-2026-73010",
-      "title": "Microsoft Failover Cluster Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-72983",
-      "title": "Internet Connection Sharing (ICS) Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-70296",
-      "title": "Windows Imaging Component Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69910",
-      "title": "Windows Hyper-V Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69845",
-      "title": "Windows DHCP Server Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69829",
-      "title": "Windows Shell Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69824",
-      "title": "Microsoft Standard XPS Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69819",
-      "title": "RPC Runtime Library Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69769",
-      "title": "Windows HTTP Print Provider Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69768",
-      "title": "Windows RNDIS Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69730",
+      "cve": "CVE-2026-62878",
       "title": "Windows DNS Server Remote Code Execution Vulnerability",
       "cvss": 9.8,
       "reasons": [
         "critical"
       ],
       "families": [
-        "Windows 10",
         "Server 2012",
         "Server 2012 R2",
         "Server 2016",
@@ -7446,1075 +5758,157 @@
       ],
       "kbs": [
         {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
+          "kb": "5120228",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120228",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120228",
           "families": [
             "Server 2025"
           ]
         },
         {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
+          "kb": "5120229",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120229",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120229",
           "families": [
             "Server 2022"
           ]
         },
         {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
+          "kb": "5120233",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120233",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120233",
           "families": [
-            "Server 2012"
+            "Server 2025"
           ]
         },
         {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
+          "kb": "5120238",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120238",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120238",
+          "families": [
+            "Server 2019"
+          ]
+        },
+        {
+          "kb": "5120242",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120242",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120242",
+          "families": [
+            "Server 2022"
+          ]
+        },
+        {
+          "kb": "5120385",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120385",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120385",
           "families": [
             "Server 2012 R2"
           ]
         },
         {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
+          "kb": "5120386",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120386",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120386",
           "families": [
-            "Windows 10",
+            "Server 2012"
+          ]
+        },
+        {
+          "kb": "5120418",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120418",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120418",
+          "families": [
             "Server 2016"
           ]
         }
       ],
       "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
+      "doc": "2026-Aug",
       "kev_added": null
     },
     {
-      "cve": "CVE-2026-69715",
-      "title": "Windows Direct Show Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-62815",
+      "title": "Microsoft QUIC Remote Code Execution Vulnerability",
       "cvss": 9.8,
       "reasons": [
         "critical"
       ],
       "families": [
-        "Windows 10",
         "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
         "Server 2022",
         "Server 2025"
       ],
       "kbs": [
         {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
+          "kb": "5120228",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120228",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120228",
           "families": [
             "Server 2025"
           ]
         },
         {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
+          "kb": "5120229",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120229",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120229",
           "families": [
             "Server 2022"
           ]
         },
         {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69595",
-      "title": "Windows Services for NFS ONCRPC XDR Driver Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
+          "kb": "5120233",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120233",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120233",
           "families": [
             "Server 2025"
           ]
         },
         {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
+          "kb": "5120240",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120240",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120240",
           "families": [
-            "Server 2019"
+            "Windows 11"
           ]
         },
         {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
+          "kb": "5120242",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120242",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120242",
           "families": [
             "Server 2022"
           ]
         },
         {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Server 2016"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69579",
-      "title": "Windows Message Queuing Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
+          "kb": "5120994",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5120994",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5120994",
           "families": [
             "Windows 11"
           ]
         },
         {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
+          "kb": "5121000",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5121000",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5121000",
           "families": [
             "Windows 11"
           ]
         },
         {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
+          "kb": "5121003",
+          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5121003",
+          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5121003",
           "families": [
             "Windows 11"
           ]
         }
       ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69525",
-      "title": "Remote Desktop Services Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69496",
-      "title": "Windows Compressed Folder Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69493",
-      "title": "Windows Event Logging Service Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69463",
-      "title": "Windows NTFS Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69431",
-      "title": "Telnet Client Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69408",
-      "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
-      "kev_added": null
-    },
-    {
-      "cve": "CVE-2026-69276",
-      "title": "Microsoft UxTheme Library (uxtheme.dll) Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "reasons": [
-        "critical"
-      ],
-      "families": [
-        "Windows 10",
-        "Windows 11",
-        "Server 2012",
-        "Server 2012 R2",
-        "Server 2016",
-        "Server 2019",
-        "Server 2022",
-        "Server 2025"
-      ],
-      "kbs": [
-        {
-          "kb": "5122871",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122871",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122871",
-          "families": [
-            "Server 2025"
-          ]
-        },
-        {
-          "kb": "5122876",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122876",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122876",
-          "families": [
-            "Windows 10",
-            "Server 2019"
-          ]
-        },
-        {
-          "kb": "5122878",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122878",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122878",
-          "families": [
-            "Windows 10"
-          ]
-        },
-        {
-          "kb": "5122880",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122880",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122880",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5122882",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5122882",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5122882",
-          "families": [
-            "Server 2022"
-          ]
-        },
-        {
-          "kb": "5123065",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123065",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123065",
-          "families": [
-            "Server 2012"
-          ]
-        },
-        {
-          "kb": "5123066",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123066",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123066",
-          "families": [
-            "Server 2012 R2"
-          ]
-        },
-        {
-          "kb": "5123099",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5123099",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5123099",
-          "families": [
-            "Windows 10",
-            "Server 2016"
-          ]
-        },
-        {
-          "kb": "5124008",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124008",
-          "families": [
-            "Windows 11"
-          ]
-        },
-        {
-          "kb": "5124012",
-          "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124012",
-          "catalog": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5124012",
-          "families": [
-            "Windows 11"
-          ]
-        }
-      ],
-      "released": "2026-09-08T07:00:00",
-      "doc": "2026-Sep",
+      "released": "2026-09-03T07:00:00",
+      "doc": "2026-Aug",
       "kev_added": null
     }
   ],
   "oob": [],
-  "generated_at": "2026-12-30T08:59:33+00:00"
+  "generated_at": "2027-01-01T08:59:10+00:00"
 }
